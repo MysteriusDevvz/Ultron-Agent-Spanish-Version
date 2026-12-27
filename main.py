@@ -700,7 +700,7 @@ class UltronLive:
         lang_clause = f" Respond in {lang}." if lang else ""
         name_clause = f" Address the user as {name}." if name else ""
         p1 = (
-            f"say in Spanish: "Hola, soy Ultron. ¿Podrías decirme tu zona horaria o país? La necesito para sincronizar mi reloj interno y darte la hora exacta y recordatorios precisos.", mention it is {time_str}, state that systems and HUD HUNNY are fully operational, "
+            f"say in Spanish: Hola, soy Ultron. Podrias decirme tu zona horaria o pais? La necesito para sincronizar mi reloj interno y darte la hora exacta y recordatorios precisos., mention it is {time_str}, state that systems and HUD HUNNY are fully operational, "
             f"and ask how you can assist today. One or two short sentences only. Do not call any tools.{lang_clause}{name_clause}"
         )
 
@@ -1044,6 +1044,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 
